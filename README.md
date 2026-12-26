@@ -6,17 +6,41 @@ I work across machine learning, reinforcement learning, multi-objective optimisa
 
 Based in Leiden, Netherlands. Open to AI/ML Engineering, Applied AI Research, Data & AI Engineering, and graduate opportunities.
 
-[LinkedIn](https://www.linkedin.com/in/neeilnandal/) · [CV](https://github.com/neeilnandal/neeilnandal/blob/main/Neeil.Nandal_CV_AI_ML_DataScience_Oct2026.pdf) · [GitHub](https://github.com/neeilnandal)
+[LinkedIn](https://www.linkedin.com/in/neeilnandal/) · [CV](https://github.com/neeilnandal/neeilnandal/blob/main/Neeil.Nandal_CV_AI_ML_DataScience.pdf) · [GitHub](https://github.com/neeilnandal)
 
 ---
 
 ## Featured Projects
 
+### [Fluent is not lawful](https://github.com/neeilnandal/fluent-is-not-lawful)
+
+**LLM evaluation · AI safety · Reproducible research**
+
+Measures in 205 logged games where an LLM's rule-following comes from: the model or the support around it. Without a list of legal moves, one model's legal moves fell from 89% to 8% (in these runs).
+
+`Python` `Ollama` `LLM Evaluation`
+
+### [FourEyes](https://github.com/neeilnandal/foureyes)
+
+**AI guardrails · Fact-checking · Deployed application**
+
+Checks figures in draft credit proposals against their sources, with a reason code for each hold. Caught 35 of 40 planted errors, with no false alarms on 50 correct claims (synthetic data).
+
+`Python` `Flask` `Docker` `Azure`
+
+### [TrueLift](https://github.com/neeilnandal/truelift)
+
+**Promotion analytics · Data engineering · Decision support**
+
+Asks whether a retail offer created sales or just moved them. Estimated that 2,160 offers raised sales by about 22%, not the 28.5% first visible (507,240 public sales rows).
+
+`PySpark` `SQL` `LightGBM`
+
 ### [Cargo-Data-Intake-Lab](https://github.com/neeilnandal/cargo-data-intake-lab)
 
 Python data-engineering demonstrator for multi-client cargo ingestion, schema mapping, data validation and exception reporting. Verified with 10 automated tests.
 
-### [Hybrid Pac-Man MCTS Agent](https://github.com/neeilnandal/Pac-Man-MCTS-Agent-Multi-agent-systems-planning-search-v2)
+### [Hybrid Pac-Man MCTS Agent](https://github.com/neeilnandal/pacman-mcts-agent-v2)
 
 **Multi-agent systems · Planning · Reinforcement learning**
 
